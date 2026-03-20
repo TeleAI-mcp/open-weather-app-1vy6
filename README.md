@@ -1,2 +1,3 @@
-# open-weather-app-1vy6
-Automated issue comment bot repository
+# Open Weather App 1Vy6
+
+Automated issue comment bot repository.
